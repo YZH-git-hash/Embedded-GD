@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AirSandboxBuildReloadHold">{}</component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/CodeEditing/TypingAssist/VirtualSpaceOnEnter/@EntryValue" value="false" type="bool" />
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+    <option name="/Default/Housekeeping/GlobalSettingsUpgraded/IsUpgraded/@EntryValue" value="true" type="bool" />
+    <option name="/Default/RiderDebugger/RiderRestoreDecompile/RestoreDecompileSetting/@EntryValue" value="false" type="bool" />
+  </component>
+  <component name="CMakePresetLoader">{
+  &quot;useNewFormat&quot;: true
+}</component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeReloadState">
+    <option name="reloaded" value="true" />
+  </component>
+  <component name="CMakeRunConfigurationManager">
+    <generated>
+      <config projectName="GD32F405_01LED" targetName="GD32F405_01LED.elf" />
+    </generated>
+  </component>
+  <component name="CMakeSettings">
+    <configurations>
+      <configuration PROFILE_NAME="Debug-STM32" ENABLED="true" CONFIG_NAME="Debug" TOOLCHAIN_NAME="STM32" GENERATION_OPTIONS="-DCMAKE_TOOLCHAIN_FILE=D:/GD32F405RGT6/01LED/cmake/arm-gd32f405.cmake" />
+      <configuration PROFILE_NAME="Debug-GD32" ENABLED="true" CONFIG_NAME="Release" TOOLCHAIN_NAME="GD32" GENERATION_OPTIONS="-DCMAKE_TOOLCHAIN_FILE=cmake/arm-gd32f405.cmake" />
+    </configurations>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="cd589bc1-853f-4769-b355-0605a0fa42bc" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="EmbeddedSvdWindowState">
+    <option name="columnWidths">
+      <list>
+        <option value="212" />
+        <option value="92" />
+        <option value="1480" />
+      </list>
+    </option>
+    <option name="columnOrder">
+      <list>
+        <option value="Name" />
+        <option value="Value" />
+        <option value="Description" />
+      </list>
+    </option>
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:Debug-GD32" />
+  <component name="HighlightingSettingsPerFile">
+    <setting file="mock:///dummy.cpp" root0="SKIP_HIGHLIGHTING" />
+  </component>
+  <component name="LiveWatchesService">
+    <items>
+      <expr name="GPIO_PIN_10">GPIO_PIN_10</expr>
+      <expr name="GPIO_PIN_11">GPIO_PIN_11</expr>
+      <expr name="i">i</expr>
+    </items>
+    <columns>
+      <column name="livewatches.column.name.watch" width="297" />
+      <column name="livewatches.column.name.type" width="297" />
+      <column name="livewatches.column.name.value" width="297" />
+      <column name="livewatches.column.name.max" width="297" />
+      <column name="livewatches.column.name.min" width="297" />
+      <column name="livewatches.column.name.changes" width="297" />
+    </columns>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.00000000010774" />
+      <entry key="M2" value="1.00005944168279" />
+      <entry key="M5" value="1.3031378477082929" />
+      <entry key="M10" value="7.685192595412594" />
+      <entry key="M15" value="20.992658636125164" />
+      <entry key="M30" value="64.0717406652042" />
+      <entry key="H1" value="117.96020033386482" />
+      <entry key="H2" value="168.64500442473008" />
+      <entry key="H4" value="209.8189743975539" />
+      <entry key="D1" value="261.6234125445161" />
+      <entry key="W1" value="273.0113635850918" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="7.8443543512577E-155" />
+      <entry key="S10" value="8.856835976384396E-78" />
+      <entry key="S30" value="2.0690193045459017E-26" />
+      <entry key="S60" value="1.4468603537276121E-13" />
+      <entry key="M2" value="4.2963989679391966E-7" />
+      <entry key="M5" value="0.005030292350995559" />
+      <entry key="M10" value="0.13556193653023543" />
+      <entry key="M15" value="0.41499765301842534" />
+      <entry key="M30" value="1.2866457893615224" />
+      <entry key="H1" value="2.364036720852423" />
+      <entry key="H2" value="3.545093873953759" />
+      <entry key="H4" value="4.728767077195252" />
+      <entry key="D1" value="6.499471410961442" />
+      <entry key="W1" value="6.924590257642259" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.47963205966263217" />
+      <entry key="MS500" value="0.8633395585744118" />
+      <entry key="S2" value="0.9639298077406432" />
+      <entry key="S5" value="0.9854127202602957" />
+      <entry key="S10" value="0.9926795657513535" />
+      <entry key="S30" value="0.9975538766096193" />
+      <entry key="S60" value="0.9987761895548419" />
+      <entry key="M2" value="0.9994475199127342" />
+      <entry key="M5" value="1.307352116169853" />
+      <entry key="M10" value="7.814565924681259" />
+      <entry key="M15" value="21.39618888649968" />
+      <entry key="M30" value="65.34212975839718" />
+      <entry key="H1" value="120.30983329052529" />
+      <entry key="H2" value="172.17937761138694" />
+      <entry key="H4" value="214.54061291378736" />
+      <entry key="D1" value="268.121264130638" />
+      <entry key="W1" value="279.9357078893391" />
+    </decayedShown>
+  </component>
+  <component name="ProjectApplicationVersion">
+    <option name="ide" value="CLion" />
+    <option name="majorVersion" value="2026" />
+    <option name="minorVersion" value="3.2.1" />
+    <option name="productBranch" value="Classic" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NxWkQviD1ug2OvT24OuWAteGZd" />
+  <component name="ProjectStatusUIService"><![CDATA[{
+  "uiKindId": "Widget"
+}]]></component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "CMake Application.GD32F405_01LED.elf.executor": "Debug",
+    "CidrDebugProfileConversion": "true",
+    "CidrDebugProfileConversion262": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "last_opened_file_path": "D:/GD32F405RGT6/01LED/CMakeLists.txt",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "rider.solution.caches.last.open.build": "CL-263.9005.122",
+    "rider.solution.caches.last.open.time": "1798244816201",
+    "settings.editor.selected.configurable": "CMakeSettings"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration default="true" type="CLionExternalRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
+      <method v="2">
+        <option name="CLION.EXTERNAL.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="GD32F405_01LED.elf" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="GD32F405_01LED" TARGET_NAME="GD32F405_01LED.elf" CONFIG_NAME="Debug-GD32" RUN_TARGET_PROJECT_NAME="GD32F405_01LED" RUN_TARGET_NAME="GD32F405_01LED.elf">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SelectedDebugProfileService">{
+  &quot;profileIdByStamp&quot;: [
+    {
+      &quot;first&quot;: {
+        &quot;##RUN_CONFIGURATION##&quot;: &quot;CMake Application.GD32F405_01LED.elf&quot;,
+        &quot;cmake&quot;: &quot;CMakeBuildProfile:Debug-GD32&quot;
+      },
+      &quot;second&quot;: &quot;8c73c114-388f-4089-9c7e-008a36ed31c5&quot;
+    },
+    {
+      &quot;first&quot;: {
+        &quot;##RUN_CONFIGURATION##&quot;: &quot;CMake Application.GD32F405_01LED.elf&quot;,
+        &quot;cmake&quot;: null
+      },
+      &quot;second&quot;: &quot;29e5bfe9-87ca-44e4-9071-df57bf63924e&quot;
+    }
+  ],
+  &quot;modificationCount&quot;: 11
+}</component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="cd589bc1-853f-4769-b355-0605a0fa42bc" name="Changes" comment="" />
+      <created>1798189342038</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798189342038</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VCPKGProject">
+    <isAutomaticCheckingOnLaunch value="false" />
+    <isAutomaticFoundErrors value="true" />
+    <isAutomaticReloadCMake value="true" />
+    <isAutomaticBootstrapAfterUpdate value="false" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
+          <url>file://$PROJECT_DIR$/Drivers/GD32F4xx_Driver/Src/gd32f4xx_gpio.c</url>
+          <line>7</line>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
